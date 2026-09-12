@@ -1,6 +1,6 @@
 # Mosaic Wellness — Invoice Audit Intelligence
 
-Deterministic invoice-audit system for Mosaic Wellness Accounts Payable. Processes 508 invoices (1,811 line items) across 15 vendors, cross-references against contracted rate card and GST reference, and quantifies recoverable overcharge.
+Deterministic invoice-audit system for Mosaic Wellness Accounts Payable. Processes 508 invoices (1,811 line items) across 15 vendors, cross-references against contracted rate card and GST reference, and quantifies recoverable overcharge(https://mosaic-finance-audit.vercel.app).
 
 ## Final Answer
 
